@@ -2875,5 +2875,13 @@
       lucide.createIcons();
     });
   </script>
-</body>
+<script>
+  if ('serviceWorker' in navigator) {
+    window.addEventListener('load', () => {
+      navigator.serviceWorker.register('./Sw.js')
+        .then((reg) => console.log('Sw.js registered:', reg.scope))
+        .catch((err) => console.log('Sw.js registration failed:', err));
+    });
+  }
+</script>
 </html>
