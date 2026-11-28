@@ -1,0 +1,27 @@
+{
+  "name": "সমবায় সমিতি ব্যবস্থাপনা অ্যাপ",
+  "short_name": "সমিতি অ্যাপ",
+  "description": "অফলাইন ও অনলাইন সমবায় সমিতি ব্যবস্থাপনা, সঞ্চয়, ঋণ বিতরণ ও রিপোর্টস সিস্টেম",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f1f5f9",
+  "theme_color": "#1d4ed8",
+  "lang": "bn",
+  "dir": "ltr",
+  "icons": [
+    {
+      "src": "./icons/icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icons/icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
